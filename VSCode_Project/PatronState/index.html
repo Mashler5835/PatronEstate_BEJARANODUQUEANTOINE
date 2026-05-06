@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguimiento de Pedido Automático - Patrón State</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Seguimiento de Pedido para Uber Eats</h1>
+        
+        <div class="estado-actual">
+            <span id="iconoEstado">📋</span>
+            <span id="estadoActual">Creado</span>
+        </div>
+        
+        <!-- Indicador de temporizador -->
+        <div id="timerDisplay" class="timer"></div>
+        
+        <!-- Barra de progreso -->
+        <div class="progress-bar">
+            <div id="stepCreado" class="step">📋 Creado</div>
+            <div id="stepConfirmado" class="step">✅ Confirmado</div>
+            <div id="stepPreparando" class="step">👨‍🍳 Preparando</div>
+            <div id="stepListo" class="step">📦 Listo</div>
+            <div id="stepCamino" class="step">🏍️ En camino</div>
+            <div id="stepEntregado" class="step">🏠 Entregado</div>
+        </div>
+        
+        <!-- Botón de cancelar -->
+        <div class="acciones">
+            <button id="btnIniciarPedido" class="iniciar">🚀 Iniciar Pedido</button>
+            <button id="btnCancelar" class="danger">❌ Cancelar Pedido</button>
+            <button id="btnReiniciar" class="reiniciar" style="display: none;">🔄 Reiniciar Pedido</button>
+        </div>
+        
+        <!-- Sección de motivo de cancelación -->
+        <div id="motivoContainer" style="display: none;">
+            <input type="text" id="motivoInput" placeholder="Escribe el motivo de cancelación">
+            <button id="btnConfirmarCancelacion" class="danger">Confirmar Cancelación</button>
+        </div>
+        
+        <!-- Motivo mostrado -->
+        <div id="motivoCancelacion"></div>
+        
+        <!-- Historial -->
+        <h2>📜 Historial de cambios</h2>
+        <div id="historial" class="history"></div>
+        
+        <!-- Reiniciar -->
+        <button id="btnReiniciar" class="reiniciar">🔄 Reiniciar Pedido</button>
+    </div>
+    
+    <script type="module" src="dist/main.js"></script>
+</body>
+</html>
